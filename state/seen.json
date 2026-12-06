@@ -2002,7 +2002,20 @@
   "agro-ukraine:1317968": "2026-12-05",
   "agro-exchange:06e3f054-b5c1-4eb8-8628-9f0a3f35f9a8": "2026-12-05",
   "zerno-agrotender:687cf082e93bac810eeada42": "2026-12-05",
-  "zerno-agrotender:687cf130e93bac810eeadacd": "2026-12-05"
+  "zerno-agrotender:687cf130e93bac810eeadacd": "2026-12-05",
+  "agro-ukraine:1397815": "2026-12-06",
+  "agro-ukraine:1343657": "2026-12-06",
+  "agro-ukraine:1322225": "2026-12-06",
+  "clunya:15486": "2026-12-06",
+  "clunya:15482": "2026-12-06",
+  "clunya:15481": "2026-12-06",
+  "agro-exchange:59615fb9-044e-48cf-aace-e3ed028e0c74": "2026-12-06",
+  "zernoua:47946": "2026-12-06",
+  "zerno-agrotender:687cec29e93bac810eead5de": "2026-12-06",
+  "zerno-agrotender:687cebc4e93bac810eead581": "2026-12-06",
+  "zerno-agrotender:68873c431d85dceb9e7a67c8": "2026-12-06",
+  "zerno-agrotender:68909b70539fb8747fcd757f": "2026-12-06",
+  "zerno-agrotender:68909bd1539fb8747fcd769b": "2026-12-06"
  },
  "fps": {
   "db51d5c95fe2357e": "2026-11-21",
@@ -3539,7 +3552,13 @@
   "fc4e0bec4d864ffe": "2026-12-05",
   "ed5372adccfebc82": "2026-12-05",
   "5530ef8a1c43dbdd": "2026-12-05",
-  "caffe4ab566a7635": "2026-12-05"
+  "caffe4ab566a7635": "2026-12-05",
+  "71c26bc07eed7f95": "2026-12-06",
+  "5501293cda64fa87": "2026-12-06",
+  "c38383e650eecb54": "2026-12-06",
+  "fb86322d2c9fe181": "2026-12-06",
+  "d456972e957795b4": "2026-12-06",
+  "4c5b4e48814eb27e": "2026-12-06"
  },
  "retry": {
   "agro-ukraine:1334078": 1,
