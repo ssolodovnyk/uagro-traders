@@ -1,17 +1,17 @@
 {
  "run": {
-  "generated_at": "2026-12-14T08:01+02:00",
-  "run_date": "2026-12-14",
-  "new_total": 8,
-  "new_farm": 4,
-  "new_unclear": 4,
-  "rejected_delivery": 0,
-  "duplicates": 0,
+  "generated_at": "2026-12-15T08:01+02:00",
+  "run_date": "2026-12-15",
+  "new_total": 55,
+  "new_farm": 20,
+  "new_unclear": 35,
+  "rejected_delivery": 1,
+  "duplicates": 10,
   "failed": [
    "GrainTrade"
   ],
-  "dup_phones": 1,
-  "with_phone": 319
+  "dup_phones": 17,
+  "with_phone": 324
  },
  "sources": [
   {
@@ -20,8 +20,8 @@
    "url": "https://agrotender.com.ua/board",
    "ok": true,
    "error": "",
-   "found": 183,
-   "new": 1
+   "found": 185,
+   "new": 4
   },
   {
    "key": "agro-ukraine",
@@ -29,8 +29,8 @@
    "url": "https://agro-ukraine.com/",
    "ok": true,
    "error": "",
-   "found": 473,
-   "new": 5
+   "found": 472,
+   "new": 49
   },
   {
    "key": "clunya",
@@ -38,8 +38,8 @@
    "url": "https://clunya.com/orders/page/1",
    "ok": true,
    "error": "",
-   "found": 30,
-   "new": 1
+   "found": 27,
+   "new": 0
   },
   {
    "key": "agrorynok",
@@ -93,10 +93,1272 @@
    "ok": true,
    "error": "",
    "found": 9,
-   "new": 1
+   "new": 2
   }
  ],
  "ads": [
+  {
+   "id": "zerno-agrotender:6b1fc674a734370bd590110c",
+   "source": "zerno-agrotender",
+   "url": "https://zerno.agrotender.com.ua/purchases",
+   "title": "Купую: Соняшник",
+   "crops": [
+    "Соняшник"
+   ],
+   "price": 16000,
+   "currency": "грн",
+   "volume_t": null,
+   "region": "Одеська обл.",
+   "district": null,
+   "company": "Авенор Трейд",
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "zerno-agrotender:6b1fb786a734370bd58ffe6c",
+   "source": "zerno-agrotender",
+   "url": "https://zerno.agrotender.com.ua/purchases",
+   "title": "Купую: Кукурудза",
+   "crops": [
+    "Кукурудза"
+   ],
+   "price": 4600,
+   "currency": "грн",
+   "volume_t": null,
+   "region": "Львівська обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agrotender:363789",
+   "source": "agrotender",
+   "url": "https://agrotender.com.ua/board/post-363789",
+   "title": "Куплю вологу кукурудзу",
+   "crops": [
+    "Кукурудза"
+   ],
+   "price": 6400,
+   "currency": "грн",
+   "volume_t": null,
+   "region": "Львівська обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": true
+  },
+  {
+   "id": "agrotender:356157",
+   "source": "agrotender",
+   "url": "https://agrotender.com.ua/board/post-356157",
+   "title": "Ячмінь Козелець, Чернигов, Остер, Бровари, Ніжин, Прилуки",
+   "crops": [
+    "Ячмінь"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": 300,
+   "region": "Чернігівська обл.",
+   "district": null,
+   "company": "ФЕРМА САВИН АГРО",
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": true
+  },
+  {
+   "id": "agrotender:363757",
+   "source": "agrotender",
+   "url": "https://agrotender.com.ua/board/post-363757",
+   "title": "Куплю соняшник ф2",
+   "crops": [
+    "Соняшник"
+   ],
+   "price": 11500,
+   "currency": "грн",
+   "volume_t": null,
+   "region": "Вінницька обл.",
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "з місця"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": true
+  },
+  {
+   "id": "agrotender:236752",
+   "source": "agrotender",
+   "url": "https://agrotender.com.ua/board/post-236752",
+   "title": "Купуємо на постійній основі льон!",
+   "crops": [
+    "Льон"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": 500,
+   "region": "Вінницька обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": true
+  },
+  {
+   "id": "agro-ukraine:1142464",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1142464/proso-kupuyemo-chervone-zhovte-bud-yaka-f-o/",
+   "title": "Просо купуємо червоне/жовте.Будь яка ф/о",
+   "crops": [
+    "Просо"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": null,
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1140535",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1140535/kupuyemo-proso-v-bud-yakikh-ob-yemakh-nasip-chi-v-begakh/",
+   "title": "Купуємо просо в будь яких об’ємах насип чи в бегах",
+   "crops": [
+    "Просо"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": null,
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1136005",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1136005/kuplyu-proso-chervone-ta-zhovte/",
+   "title": "Просо купуємо ваше",
+   "crops": [
+    "Просо"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": null,
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1118592",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1118592/kupuyemo-proso-zhovte-bud-yakij-ob-yem/",
+   "title": "Купуємо просо жовте (будь який об' єм)",
+   "crops": [
+    "Просо"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": 100,
+   "region": null,
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1394873",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1394873/kupuyemo-proso/",
+   "title": "Купуємо просо",
+   "crops": [
+    "Просо"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": null,
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1081032",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1081032/kuplyu-proso-zhovte-ta-chervone/",
+   "title": "Куплю просо жовте та червоне",
+   "crops": [
+    "Просо"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": 100,
+   "region": null,
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1398525",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1398525/zakuplyayemo-na-postijnij-osnovi/",
+   "title": "Закупляємо на постійній основі",
+   "crops": [
+    "Кукурудза"
+   ],
+   "price": 6400,
+   "currency": "грн",
+   "volume_t": null,
+   "region": "Львівська обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1398491",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1398491/pshenitsa-yaraya/",
+   "title": "Пшеница ярая",
+   "crops": [
+    "Пшениця"
+   ],
+   "price": 9000,
+   "currency": "грн",
+   "volume_t": null,
+   "region": "Харківська обл.",
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "с хозяйства"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1398490",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1398490/kuplyu-proso/",
+   "title": "Куплю просо",
+   "crops": [
+    "Просо"
+   ],
+   "price": 16000,
+   "currency": "грн",
+   "volume_t": null,
+   "region": "Полтавська обл.",
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "с хозяйства"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1398488",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1398488/kuplyu-grechku-ot-mashiny/",
+   "title": "Куплю гречку от машины",
+   "crops": [
+    "Гречка"
+   ],
+   "price": 50000,
+   "currency": "грн",
+   "volume_t": 300,
+   "region": "Сумська обл.",
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "с хозяйства"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1398479",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1398479/kuplyu-kukurudzu/",
+   "title": "Куплю кукурудзу",
+   "crops": [
+    "Кукурудза"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Полтавська обл.",
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "з місця"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1303657",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1303657/zakupovuyemo-vidkhodi-pshenitsi/",
+   "title": "Закуповуємо відходи пшениці",
+   "crops": [
+    "Пшениця",
+    "Жито",
+    "Зерновідходи"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Вінницька обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1332108",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1332108/dorogo-zakupovuyemo-vidkhodi-kukurudzi/",
+   "title": "Дорого закуповуємо відходи кукурудзи",
+   "crops": [
+    "Кукурудза"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Вінницька обл.",
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "самовивіз"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1391343",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1391343/zakupovuyemo-kukurudzu-po-chernigivskij-i-kiyivskij-obl/",
+   "title": "Закуповуємо кукурудзу по Чернігівській і Київській обл",
+   "crops": [
+    "Кукурудза"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Чернігівська обл.",
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "своїм транспортом",
+    "забираємо"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1302097",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1302097/dorogo-zakupovuyemo-kukurudzu/",
+   "title": "Дорого закуповуємо кукурудзу",
+   "crops": [
+    "Кукурудза",
+    "Жито"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Вінницька обл.",
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "самовивіз"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1204788",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1204788/zakupovuyemo-pshenitsyu/",
+   "title": "Закуповуємо пшеницю",
+   "crops": [
+    "Пшениця"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Вінницька обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1388798",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1388798/zakupovuyemo-vidkhodi-yachmenyu/",
+   "title": "Закуповуємо відходи ячменю",
+   "crops": [
+    "Ячмінь",
+    "Зерновідходи"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Київська обл.",
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "своїм транспортом",
+    "забираємо"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1233969",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1233969/kuplyu-yachmin/",
+   "title": "Куплю ячмінь",
+   "crops": [
+    "Ячмінь"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Полтавська обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1233967",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1233967/pshenitsya-3-kl/",
+   "title": "Пшениця 3 кл",
+   "crops": [
+    "Пшениця"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Полтавська обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1219526",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1219526/kukurudza/",
+   "title": "Кукурудза",
+   "crops": [
+    "Кукурудза"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Полтавська обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1228388",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1228388/pshenitsya-furazh/",
+   "title": "Пшениця фураж",
+   "crops": [
+    "Пшениця"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Полтавська обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1136417",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1136417/kupuyemo-viku-yarovu-ta-diku/",
+   "title": "Купуємо вику ярову та дику",
+   "crops": [
+    "Вика"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": null,
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1369151",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1369151/zakupovuyemo-gorokh-zhovtij-nasipom-f2/",
+   "title": "Закуповуємо горох насипом Ф2",
+   "crops": [
+    "Горох"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": 500,
+   "region": null,
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1135202",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1135202/gorokh-zhovtij/",
+   "title": "Горох жовтий по перепису на елеваторі",
+   "crops": [
+    "Горох"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": null,
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "з місця",
+    "забираємо"
+   ],
+   "also_delivery": true,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1398540",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1398540/zakupovuyemo-soyu/",
+   "title": "Закуповуємо сою",
+   "crops": [
+    "Соя"
+   ],
+   "price": 12800,
+   "currency": "грн",
+   "volume_t": 25,
+   "region": "Львівська обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1307817",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1307817/kpuyemo-soyu-gmo-polovinki/",
+   "title": "Купуємо сою ГМО, половинки",
+   "crops": [
+    "Соя"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Волинська обл.",
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "самовивіз"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1314973",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1314973/kupuyemo-soyu/",
+   "title": "Купуємо сою, та половинки",
+   "crops": [
+    "Соя"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Волинська обл.",
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "самовивіз"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": true
+  },
+  {
+   "id": "agro-ukraine:1397897",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1397897/kupimo-vashu-soyu-dorogo-lvivska-oblast/",
+   "title": "Купимо вашу сою дорого | Львівська область",
+   "crops": [
+    "Соя"
+   ],
+   "price": 17800,
+   "currency": "грн",
+   "volume_t": null,
+   "region": "Одеська обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1397893",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1397893/zakupovuyemo-soyu-lvivska-oblast/",
+   "title": "Закуповуємо сою | львівська область",
+   "crops": [
+    "Соя"
+   ],
+   "price": 17800,
+   "currency": "грн",
+   "volume_t": null,
+   "region": "Львівська обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1397902",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1397902/zakupovlyuyemo-soyu-u-velikikh-ob-yemakh/",
+   "title": "Закуповлюємо сою у великих об'ємах",
+   "crops": [
+    "Соя"
+   ],
+   "price": 17800,
+   "currency": "грн",
+   "volume_t": 22,
+   "region": "Львівська обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1397905",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1397905/zakupivlya-soyi-u-velikikh-ob-yemakh-lvivska-oblast/",
+   "title": "Закупівля Сої у великих об'ємах | львівська область",
+   "crops": [
+    "Соя"
+   ],
+   "price": 17800,
+   "currency": "грн",
+   "volume_t": null,
+   "region": "Львівська обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1028650",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1028650/dorogo-kupim-soyu/",
+   "title": "Дорого купим сою",
+   "crops": [
+    "Соя"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Вінницька обл.",
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "своим транспортом",
+    "вывозим"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1213516",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1213516/kuplyu-soyu-poltavska-oblast/",
+   "title": "Куплю сою",
+   "crops": [
+    "Соя"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Полтавська обл.",
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "з місця"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1398446",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1398446/kuplyu-soyu-gmo/",
+   "title": "Куплю Сою ГМО",
+   "crops": [
+    "Соя"
+   ],
+   "price": 17700,
+   "currency": "грн",
+   "volume_t": null,
+   "region": "Хмельницька обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1129507",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1129507/kupuyemo-girchitsyu-bilu-ta-zhovtu/",
+   "title": "Купуємо гірчицю білу та жовту",
+   "crops": [
+    "Гірчиця"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": null,
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:971982",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-971982/kuplyu-zhovtu-girchitsyu/",
+   "title": "Куплю білу гірчицю",
+   "crops": [
+    "Гірчиця"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": null,
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1369149",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1369149/kupuyemo-girchitsyu/",
+   "title": "Купуємо гірчицю",
+   "crops": [
+    "Гірчиця"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": null,
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1136895",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1136895/gorchitsa-pokupaem/",
+   "title": "Горчица покупаем",
+   "crops": [
+    "Гірчиця"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": null,
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1144828",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1144828/kupuyu-girchitsyu/",
+   "title": "Купую гірчицю",
+   "crops": [
+    "Гірчиця"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": null,
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1136377",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1136377/kupuyemo-girchitsyu-zhovtu-ta-bilu/",
+   "title": "Купуємо гірчицю жовту та білу",
+   "crops": [
+    "Гірчиця"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": null,
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1372853",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1372853/kuplyayemo-girchitsyu-vid-3-ton-z-mistsya-oplata-gotivkoyu/",
+   "title": "Купляємо гірчицю від 2 тон. З місця.Оплата готівкою",
+   "crops": [
+    "Гірчиця"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": 2,
+   "region": null,
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "з місця",
+    "забираємо"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1032068",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1032068/kupuyemo-sonyashnik/",
+   "title": "Купуємо соняшник",
+   "crops": [
+    "Соняшник"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Тернопільська обл.",
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "своїм транспортом",
+    "вивозимо"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1332109",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1332109/dorogo-zakupovuyemo-vidkhodi-sonyashnika/",
+   "title": "Дорого закуповуємо відходи соняшника",
+   "crops": [
+    "Соняшник"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Вінницька обл.",
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "самовивіз"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1309358",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1309358/dorogo-zakupovuyemo-ripak/",
+   "title": "Дорого закуповуємо ріпак",
+   "crops": [
+    "Жито",
+    "Ріпак"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Хмельницька обл.",
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "самовивіз"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1385914",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1385914/zakupovuyemo-vidkhodi-ripaku/",
+   "title": "Закуповуємо відходи ріпаку",
+   "crops": [
+    "Жито",
+    "Ріпак"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Вінницька обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1213319",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1213319/kuplyu-nasinnya-sonyashnika-poltavska-obl/",
+   "title": "Купую соняшник",
+   "crops": [
+    "Соняшник"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": null,
+   "region": "Полтавська обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1051155",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1051155/kupim-semechku-tykvy-dlya-masla/",
+   "title": "Купим семечку тыквы для масла",
+   "crops": [
+    "Соняшник"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": 1,
+   "region": "Харківська обл.",
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "самовывоз"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1045647",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1045647/kuplyu-len-maslyanichnyj/",
+   "title": "Куплю лен масляничный",
+   "crops": [
+    "Льон"
+   ],
+   "price": 18000,
+   "currency": "грн",
+   "volume_t": 20,
+   "region": "Харківська обл.",
+   "district": null,
+   "company": null,
+   "terms": "farm",
+   "signs": [
+    "самовывоз"
+   ],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
+  {
+   "id": "agro-ukraine:1204707",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1204707/kupim-plody-rastoropshi-5-tonn/",
+   "title": "Купимо насіння розторопши 3 тонни",
+   "crops": [
+    "Розторопша"
+   ],
+   "price": null,
+   "currency": null,
+   "volume_t": 3,
+   "region": "Харківська обл.",
+   "district": null,
+   "company": null,
+   "terms": "unclear",
+   "signs": [],
+   "also_delivery": false,
+   "dnd": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "has_phone": false
+  },
   {
    "id": "agrotender:306718",
    "source": "agrotender",
@@ -30225,12 +31487,22 @@
    "has_phone": true
   }
  ],
- "rejected_today": [],
+ "rejected_today": [
+  {
+   "id": "agro-ukraine:1393215",
+   "source": "agro-ukraine",
+   "url": "https://agro-ukraine.com/ua/trade/m-1393215/kupuyemo-gorokh-zhovtij-na-elevatori-f1/",
+   "title": "Купуємо горох жовтий на елеваторі ф1",
+   "signs": [
+    "на елеваторі"
+   ]
+  }
+ ],
  "phones_enc": {
   "v": 1,
   "iter": 250000,
-  "salt": "HdmVCrp6z1ed7NHrZtCm+Q==",
-  "iv": "llSf0PhWA4v8MNDb",
-  "ct": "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"
+  "salt": "1CX+/+tRbhYx3/fU1lZVPw==",
+  "iv": "NXZDjBlrLNnPtcao",
+  "ct": "IxOXhhD505x+dxez9RD9/jKuoFTx8qd/ppne5S88Ictm1Odfx2Xq5yzzfFyqCNWT2/zhR8PMjyDLqCidoNMauXGqiNCSBVWctJzoys+wMMzUHyz6ZniQVeFqkqfGgVosmI5esP8FjLTQCfuR058LozidR/KUKObaUDnv5a+PdNXTopx96DG45DYVJRA9OydZtCaM7FmTo798XBNRGrD48+GMRAf4Z3YZpRpUXamJnyYyegIhlRMFjE48Cq6kqj/5r2bh7T+PfIfvlbZ2fQGXib8brfTUpQ3rQPA1dCCi5Epb5RF/yGSuzNrvWMmc62RD/e3zIxpUvPUwQJPj03mGL4/XCEcbQryuD/m6Yothzx8BbH67kl100VAnsRyQE18ymFpO1Cx79sRc7MrMVtWf/2v1/NW79tlT8g5C4mGaYC+ulC8tqelfE6iyshOHZ3eft7HsPO/qHvVp9j1A6cBU47aFqctGIEU7NPJSfKN3VhIcmLNirlWE4DRoMQIYympb8xqbn7zUmQ890ANTNqbmxCXrPVroh/exbrP2UHWfD7kD/Iw2SrquiyEobevfc+s6gaj4weg35RkHy5xztF1tgF2AleAyGMtJ+YGyNvS2bh2ozgJOmQnPuA74OoDMR716Dm/90X1RVhiMazkzG51Pvm09EEynAdD3LhAnXWinGrYtAVSVyYMepSZrmslvFb+wcArARZNt5UTR/DGSRcMXlCxVsHdsBnuxBXcwvnYtQTHqSIO9xYetxR1HFhbGH66y2ROmCVKDJjq8MIC2QYYuxYZs1ZzcAfBetguJh1Eu8kOzUS5nsAoByDIjaVyjNsdvPh5NUBEdA1R8aaTtHx77l0KFeH60yREcVN27ftNqsc2on8OMkcu83Dd/h8WLxpx/f4P3DiA81VtSWYG1kBlnkhGDoi+7JekPCPbY/VlHMPMwgU19M4167cCDhCbhp5d0pR7S+qqxxvWWfAvQhldOD1dkHHD+ialO+xts+vcd5LkbBGfaMJJnuztvh0cMOJ7FoJKdhrEVJplSeNDdLXnZFT93nrN7j2+JzyGk7EglWlmAfFNUzLTQ33ell4DZ5ymB2qmkfDdBqDZaf33lJ9OcoToH4Df6ozgo9Lxs6WRL7Fb3PWbCRqAZGiZ5/tQvya2OLJdJ5u+SpUUioPzyRSZnNe/D4yiXmA4iGJ9G0E9siadm9WiCWTTNqy4mr8YA9z3hQPheLHiLsPrklMrHyBu6LcegbEYm/BIT2qvHxXng03e2io4GdqDRcz8LADuchuuIwSPpT01+GhvMTuuaZyKxMtBSB5lRwHIkPeYm3WlvGcC3GWICo9RiavL1qnYZheulkXgYGC14mYw7zVJjQiwWLOo4yVPEtr/09DIBWr6B/mpFyRof9uRNPvjFgkfRKctCerPsCmnZ1/OqEuHcGziRLfJTFmX/bElrMajRAu7V8NvB2N+rlyLGMBuNleHpAdCqHNFPagOlUT4A/QtwuNz7z/mwGEBjyqLNMcghv3eNbJW0c2PzgCm7naOEFyHGHP+Gnq4ZN2DsYoEzrCeddqv4CJdcBhkKW4sXEKYABLclFtoNScruBj/3r7ABL1qj65yH3Ol9zqXURn/RLualn/DV9UF3PmotaHiLtEOitm8waSAoFprBnNLJ3m0p2L1kNnzIhnIxUhJLicGOPFREJS0BQVSiFWMzoAmthRaUF3hO5jbqpHtiwrP45qqNHUj4YOG2FjuG3gaXOMsZF5evY5iGPqgZ3lo7D0prTz3OPAVwCAQxWD3AzDeF3qQQsUaJRFI10x+aH3AK6MF73+QYCRR9X/tC5n3r++VEH9DEPfYFI/cuBAMuyyo7FrPqJyS4JspNnS9zZpn/mEw1VjgEH32xIuxDeLvS8ckxIsvxN5Q3nx+tjwj/REohtS/2dZndZWgEi1+EmwvdwRV6okNtbzKFxjX/MdPeV/qfsa3K2yroqcJ8m5ovHzxqD3mKK6oQpWlG0BRyQXPh/G0YVEjsWb517sXPJ6iXLcosgsuCtVXqgMEVLRW1k90OOn5qQRxW1HmruH7B7zq+1V+HpbUYxxYvZzeE+RHfsdU+P63UINQAc4ECF3Dii25oYNzEggSTzMleJemOvoqh9OFI17y1JPMwBd4albcPenJU1M9VNi3h5pPCm7PGAhibUjK8MN+Vctnx0Vw9urW5ckodlbHJmWVCJlfg5+FZdqLYSqF79qnq9H5Y/W35auOIb9jgKqGoT8eNWLOcl7h9sD39zrd9so/uEXFHpBWucYU9x7DZNu+E06Nz7iACrec36COKDI2KkoVh7rnEzL5a65Jj/M0CDVWDLItYoiEXY7SdGkGuMgO7MP81p14CCgyZESxfCQnStoB2AWpo6+VPvX6K4pdkvLdgxCBMo6DXR0USq7htxDFFWRJzgzZlSEfZuLeDngvZ9ynlmhTG4SkKKVP9LkNkydtwqngFxZQ5VkMVmQnqYJMcp1S4Tp6qiQcvw/Rs7qyz50/bY3sXgPxvCncdIIYxRHOcpzdTlvHivi8z6BlQr+xTGomsVY2EphWJyOWJFDRgFYytCth14B23eU27XLWanYbu+ahEEIBlOWsy8B8jzY5AFuQ3YgCf/f/B0omrU/cyiKDtEQ4tdGDMxxLX89F9iraRcY/3WgN92JfLAoS9F8kEgMdww0vUAjzNeajEFLpPcH2p/DmmhU549ETmdZ7eOZj/5UFtFEinITRawTS3qUL+IkADiB7lKrTzRYgMJYL39QDq+PqkGW8pDr1ZqA7p7MPLz9m93VgTWaTMZhkn2011cGEuHtLN2TkxYU+Z0X4Hndchnmgwd+fHv2rIFJZ+eRhkFqG78CskfggOVehYKX49TvJuS5JA2iBQoiqXqWsvdZBfMbhKZjYF4Kc3i/vMNivIGsv8O2sGVW3JTfG3JG150eyQaqu4Odv9UDLeAeOlBIxZm10oVwgeZGaKDvob+p4c+CDtb+lbZZfy8ptyx4VwfqLOP3ua5Lw5st0ME8expY78Ru5GMa0cqitI6l7DJFX94QhwEjAYyJkYzMNNbgYqa8vEpe53Ppoy4Zh+eM/iH3WGJ4lNsnwnqxKOYXEdoczw+YRU/j41URx4EUdZotoDgFJGpA1bKlQwkdmgV/E9vKRSiqnGnMcwRt7OoSM9L4HinqgJX99KWeeL0q3wXOvajFeDphkQJ8kBpTWkZFJWR2gS0sdL0HIRp6XXcE7Igjm9K3HMeCDORxiMh67/SpMhVVtT7D897uLIPLgDChDIFxZbGL8J0NRa0CjN2jqsfK9NU5w3QaXSXmxL4K+MN16e8gWwR8QP/x0BizpA479EX7Ch3jjwgZ8vqgAoLL0biX6tgV4hX6GuP9IYdBKZwol61HBa176DbZmTcf29S7TlSxoJRvS78tjsC+3i/XsmNGhvMc6k78dMgHGsLZFoRVOySAE0bAB/nbGz9D9a/sUtjRVX5VON82NX1M0t9Su72bfwXlIxRPaoHPurEj/QblgFm3JITv57jJiNQwE424WE4meNygPE/hRkiLn78F7iNQtBxJkziH7+upiXjnZWUKItNYc1IkpF3u/c0FNQadfgps4o9m7ne2xJjq/WwJcptRcObouBZG0dnWZ3oDFzaT8ga64HYmLEg2apjOnPxtb2MKkYyL1jMzTgjJZFUEM477MraHcyu0HnkgWdyfuw5UlIzft+EBuF8qBmFRynEtwBUCmt8GMkkDkH4shenrZ57GhO0q255bMaMUxNLdA/rxplRLFxvMMZYPCWv3EXZECTtmwHyh5DKvlKyqPPp+2/QlQMGO4ivYXhhiEcjLJuHxBWMbbb+ibSzF1wkXbSRnQlUt/bW6UvJkRJ2ygwWGuFaoCuN3iuxh+STclH7SV6DUn9GMRy3dDSPMqWlatMxsdVOBhgK+KMYhpJ90KYDUOAmW7q74CryGhljEH1Rp1lAD/dIZfoDUhW3/W39uEQ1cyuSfjNgAKLTFJtqzUaJDdCXz6hNBDbRrGJc6wpQE2F49Ff6RETnUDzG6Br3J7ugC19mBl/TGQN7e/IZoCno7UeqiLkGUGeYdDGQMRIUDGQYQLvEzvQPjRLVJRjFP60YwJHA/xDHGVwMWPzrhms19sOWMLZ154SgxLVKu9owQjxyU3BMgxsaB07bwm4CfGEdWD9+Gkm1A4C29PDbDOeXWYTeWhROxkv5A/FMUnH43ZYG/Cq3Zkie/DOJ88oA0IznmIXleOlvkgj3YunhGPw5/7BRVdyd3QUO9ttM7179++Sliub6hcbhvoN+9CbGz9sDPpogb5TsxjpYF+7GJEhxOibwizCf4bP6jOkoR8yGdBmeN3M3h/Tgetbq/ErQJGKLkmtORHhyfu89hd0XZCzKVf4mQa3lHTjfR74A8rMSnar8HiDJuVZ4/obIDnwNP/N87tUj+9NhPV+ISGe/k+lcxJNRJLPchPh2inWhWG0a7NiXmJK/R3Mof06qLmwUVhpiRVUYbRV2ssiahyX+KOFUhUlByvmVkcxUg634ncGeTYn0dfq0+DzlGPX5GRv4VEzKmqLQvkyJTPdpvimHW5Qogqjtos/Arw9KzHNEN+dlO5omOEU5Rm/UTK/5tQf6sVaqJ5J/PYZHlfGAh+0KYeJkfrSFNRfqtysCO0yPDHiaoJlOHnv+bcDydf4TaCNgyy9Jyeb7XeJdBPbqf6jnxRL7j1HXHUEG0Mn7kZYHnsFeyW74piGX6tGE+k74QzpOb6ZZEJJXS9OUnGGz7GWjRElJ+aYmmFhAeuXi3V+byT29JyT8wBR7hWbgmN1b3O4aDP8DCvZGphPqHXWB2MaU8L7QjrZZbVRenINhtpIoKjNb1qalmWn/2yaassA/f0EcKz64/IQMBgTA7PRObuL7P8MrytCzGhn1xHPyvwYLQ8GPrIEs7b9yfsof2NA/4H44+yg+onnmnN8yH53ya70/icOZYiypyWCJ60k34588sUvcjQG0vbsI/k7gP2g7exb0SHYO+lSO6Xq5YExyQjg2tzbbT56b+qPMhPd7+4V7B3Pgnv5FE+pJSElCPqK8r3swR+aY/POGvow5q/fehxKrsekIqc0l8DZLnT6nVVCzTwE9JM1uwRsCDB66pkIOPyFI2gTNdDF5HBh63CeInsqLjJww2RuCgkntojCTbvQmUk02BRbbpVCrME+9hIVxLiPvGk33VRXB99qz1VOlxR2KngXx7Tw/imaNkW4lWCrhtVxCphnrJcbbZvEn3+U74B1+S37R2+ob6HQclis41smOMoViRPdHsJ9sDEDcIGwIV1Rx4YMv8Ffzk4LG+9DMSi9YakNNcVlegh6IEfZYSlo3iJJPfQYCCchp5h0GIU7Eqq0GdhPZ1BcR6N6dnURzEdKMwnb+Hi76svgHUyLHsReYSgJf8dIoSrnYbilQnVM6pYPzG+yQLKiM6JBOnNk0w8JffRP+xKaCnsK3+qYf//a+JbTkzwwcPf9D1wAxDnOVbykytcXZeRgZ2UaHfEi8EMjNwBnwedUktMNeQZAO5M3p/qlXrttOmTrp+029YjDX1VdXBPHZt9Qa9BJBZW0nqQwdtOGB87Clk6WWj9T/ITHqo5g6TIkzUF7mbRY2nDZhfU5sWcNwotaOwyiPZ9zhOfX6y90gB2+1lVi2BiQzCsnohyQkP57JQdl+V4pBg5H/fOWTVEkuE3ePJTC9Ag2sSorY07J4COCr4LvJCbKp3JwUcCX6pD89EfvIvS2UaZtZj7g0G00QE9NA9WfnKVSIha4KjMfzfrq/cY4HlBeupJ2+bjvjqm6Pyto+bqclyf0HKcE3RuwyCJDpIry00nKDRhTVBcy3rQl2lBZh4LdmIfcNFgo+qMV85vcyHQvuARVs/RWXiyM6oMVHAHoxahFB7ciHFa4MThaKg7JxM+zxv4oMRLMEq+1lDegG7gyHMhlkgmONOkZOlo/45C7pE6IJpWN3aqkRDKBBuodvOnsro1tqXZSe0ucBxYQSK2udNg3uSPdp4hRopaD9/Ezz6/knQ0TUHXetRMmCNxYhjETwpIW6mGW9tL/3encgN+Yd+Myvtl8HLH75xhcyePhHnKPx63Tk0BU4mpYrs3YSaFppw8rcTZlmavx4Vy8G5E6pEThkllnX975LqOB7rOb9diey+eKbFFBg46Dv9142lflVtn6zOjNtgN2hTZXZoeKy/eI5IIIAA9FDR8Xnc06t7oSi8D79Arn63Q9jABf9iTqkX+oYEQtxrOUM+S6UwrESMi1lSKiofBclTKrUTkhysvRWZogSDD3Do2KqyvAnEtiZK2vhXIBqXwjZ2kQaPSCfp4V/TY8lhNW+1LzJ8J6BZskW8PfpX/nUVBymkf7US54P69BQgZhtslZoT8QznCPQFp8gMFgx97ymU9FVhMQKB5YtMYkqHD7zqh1rIKbgvX7tj5GE4W0HOTy1pvCNM/bztBFc+CBHSbAjVSFLLr743o6IE+kAJAV4BJPlgxClvHPuyO5XDR9GEbbXk0Uepi0+kC+4p9lpZB+YDfk7sHSceH8zPaH314yBfsgLDFA/Ie8xfxdVbtOINpGF5CpdhiIhJ+cPk7IFbyZOZ9oNiPf2XYjujh64RJvnI8WsNbRHJ6sbDXsFZKqxIQpgk3TbJr5ks3vsqHVKgYWwrFqgZ/XIfrVdNKP/sIp/ex9mhEePSgMz2tzIdrDrus503uWDKy4Jij2ETLm1KZMi8xKXuaaih+vKjgDDXGg9Oxxicw4zn1amf5BmS4MlGTLzCbwDSOIsn+DSyOiHaIXzcEB1FhRCA0+7yskkhqBNzdMDPUWIunxmvscVDTjJciCOwqX/Ps1U0Fd/ohyAeI46pVORdbBb1HDanpE9rtGoq+y+BrPrq8aTY5DjzKeTDqg1dGU8SNil4EGsS+0Ic2Gzn5xARxZBUS+4Kg6kh4M4UYPCc00+L8NCXXlee6AtgTt9LBgx9LYrbboYu6tlwuZ9kk5+2Y8FkAVrRpJzzhPyZx3RM8xg1aVQuXfow5bBhPHzx4+SUEJ40Q8cGP+fd63HWd6ZHYnFFSae3MRbaEN5AYiYCtoThlcUcL0e5OrdkxxbBmSwAugouofuiYhL4T1LcL/84x+irPTQGy2X7Kt88zjY+LUFX9JVZIrZ5tt9BGij0ewtgYy4W2PB6xcX1iz9Dp1qIFPtGRfrOf382p5dj4m5NLQMulLCaP/kWhXrKINwlbTh+JkXBfwDZHJZawHA/8v8wr77wRfw87ZsFE7PwKo0VTJCsF15BB/+3VrelB6bO7Qmt8btMO8MUEbGqYb1/uQLYJOVUyPfdHFKYkU2h6TIGzhQ0M0cOk/5dYAlFmVNL7xeemC7/7wrBUcOmDK/ABBBfJP8NsWo6/GKNV038PXTFX2jXljKCjYg0zKFCO4ki9+VbqhedvrDjCeL1sE2MkuE1+a2i9yvccinwiBRuneilqSpMLTpRUro4imTKAICxlRhCXzlTp/DdP48ZREpTFty0Lpr5e5bA/PyxlqWAcXzZ9gdvIBWyzEhuuf92UIO7tVE/Vu3o0FO6M3tHEbSl5fjjVVDZSToCy7HMl0eWQqTD5m1RSaXl0poqOr40OWQdkR2CCckDjA/OzkVw8OqmlE/qmFxLPj6pOxltgDGkcwGJLozbZx79aNQGSzSPLjdd41UdkKGw1nxOa7UoE9c2eAEe/RWyvO+6YF4zQOZVMqxHLSIjJopg1x3qmJyNqa9Hh/SOKE0CTKR8URs9NCKsYI0gI8dtm7B5yGPd6GWgsZx0V2rInSYx6g8uViNrMTENwDvZkQWBnDwboXx/aEj1/+tBH0kTwmjYbtQQNi+gVZ5uhWvw263Os3CoyGM4cQKTM/dww9NTa+fFrLoXoA7gDLpbzk3QVMZvZ9BnCBz5mOzHZLtU4Yc8apptwbt1M4roqJBEn/Jj31DVVcOruosieBDv6to5ybeaIk2ChNqS76MbnZAH8dICEDgI8MOLBWCYF06r0q0nGNSrhk/5OwJlqnT9DIN6FyWqG4Waos6pcdZ0z/68T/FrPgJey0yCO221I9sVf3f5YJ3HeRhX01jFowsu5cQy3yIOWmF2szxVcSnepxEHzDfZkSJ8H8UTpnsxlfgIrAoD8NjkMqh5xDe4EgVRtWusVE3S+qdlg2QxJwF1LPwYt6a5CnqLOgdpXmrMEVM+o/gKnDXRMvV4kVq9/esiYwad/bhrjb6KfXnJEm5A7TgRww5dDO5OpWlvKeFg9sa0IvfWzgrZvCuSH50kbmUeSjdL3GDZpprZmX0t5P5xD131869qgf6Yh08hXBkoeFgGLv5TBmzN4FpvgjcpH4vUHMFmPZujOFJf9VqYbdbaJumvCnJHqCzs/QX/9pyh05mU7zezoknhFabQ1ZbWS5yNolg7XpZLhcjo6IEsG2d6Wz0oSCOosB9dz+kyqxPYpKao1XQpCOuy3cFVJkfbACTG91DeaHA2xeUP7vargM9La3/NO+TMEkP/44FJ3yy287EUUPbP7EkGE+2h4f3j5/z5YONS40YPrt6eGBvaPxfdj6Or76/lgmQECBkeJmMhC6rzIAGVB4Bis4YSUYXPhGbcCcSAQFsd479RB+oa+BsQVZ1oMiVtmgl5avOANG171iDKk9r3fNJOsEKoS1G9K/R+mTkvIZYKGxFsmXXoBOiraQpP1ZhzrfrUPkkFkMDv1uivLT/JNiUblWZHXkEFXRV7ynVhj6/t2NMeURm2kNJnHHPm4oJRH/oGGuyrc+SdeM14ncq2/LcW8wmpF3I05JIwEkRC91lAz78bryeIKviX1H3QR1pVahwgJBAKvk3nX9+Pa2lKTLCWLXM+5xVVHp1bUAe8jtJCMxVzZ+GQIXOgkVEhCrR/cNbz/zfzssOZNZ8+UZJb9n7H07gtnv8UEox/8lrgEMOxNhVbbsCeKwNXoEniIKk5mnR3pf/AbMWRKh3sg3sA3853AZWRpKll5V5quGb1HLIipfSR9WnC/YCiceJG6mTqPjbSLTjXszvYGFFBRHKyJzz/Sc80J4GuuAwB3FVdtfm09g8ug4YxSl+5R4MZqESHMKG4wOHcNgyhJs7yC5x9XPYfZKVA9VuDKAvSFJrWV/ZXvtm3UIgq/9LAS585vBAo3s8GkUSmkAKrwFnLJxz3EYJTSLwSyD6wley2kBL4DNvGd35Umn1Ica0rVhASeMXJ4zgcUFh+IfMjqm+Huq37RzBcHjFv08rOCZB3MEACP4gqKU/87fG8XFGS9rdVhYB7jqCl0tQ+Ty+9481OfISFHVb8wmThWeOS2lhAQCJDDwq+Fsn8gY587VGXK2+x1tDJIwsuaxiYUijv/0t0LzYOY5ML+ks6E+6lP6W9utKlrPFM6r7feN9MGDkCksnssE9v55gGJda80gf36aEV7zhkfVTLVf7kbN9aNnFrcwsvY5veOHSk/W4yvn+WEKTE/xpo9wZ66SMjQAimx6RcIqrvn35gzseaaQzAm5SLjDJobc9Y4NgKM433rNTwwmaps7dqbJtuCJe3k0F56uL2oRilw6oBeXr6paURS1mmlGHVhz9EKy5YDjX1hv2TMG9zRAPIfgYkb+JzypeITdsYlrGFfsy/OVyVuGF7LkhARyerE+QyaoIjOVXmMqD01GEBDqHXhIE3Ui5iwF0Vdn2/ji4Sm/cQFvSluu44BqPFdAnY6VaNUUcRmQ1qB9tYxHW+lJ6PbzRY9IERmHX8MCyYpJaouZUwRqi75GkN+n4GdpquKuF1fvV5d2kgwpq6bVnXbl/IwqHRYWIujrzWekoFoIFG2TfjVsuJ+D+RKQAVujZ2hc77BlqD6O/eUA9OVx0iJYcGUw6aOmSeKgjsQk0z4d7gLb4BzuDwfjd2P7H5AAL5lELz91JKX64ss8+OZBmu9rCaudm591Pw13/dPmz54uOkUbd60/6Uganrd4BTIZQly3InrauEJf9mpIMSES7v4kVhuWWIdmFuj5VX6Cppf+zWVdOdpi3JbLNw4MMY8VpTtcx6ADd9MyGnzXwpuopmXPZ2q2EcCHtAyAoJ4qqtMi9+lnpjwDMhtMyvmGW/FXzY/UM4W9cDfiw/32/ygKTkuyZc2NFXZWS7RT7YJFwUAp9n7tg/gSmxyw6fBIW0OAZ21VIGDliY7hoqVB6NLz8uUn9iUKZhsOVsu0vE19JWO1CqzUToKIJY0ULGhoK/EjLcqvv47+JiWPPthCJlRgtq5uwp976+TfgAcrNpUw/ps3aoS22NQ8t+3fSPrJIxjkXS2uBEPD2m6tPp/W+239j7bBZi7BeDQ60ACuFPybrrIDrGXp4VCB2qHeK2U+I8lCADoL8g3X8hhFftxU+slzCeE6mZwIVz92ro4CcC1UXbeuJ4i7wyzSy+dpralbEIE41PINNO0YB8XSFUedkZzPcx7e37ZCZ5WqlUkiUbe/7pzlDBYNICZORsq252M6HaYUDNd4MFufPmzj+v4mbWDmSubpv9lKG873vAb0yDTSptiQrYWbeeYClP2tjMWOD6P81oNNoENUVMEUxq/txjkUsoYTnQfF3stk2gU0e8XZLwJF3OF9cBdd1HNWHiA9OJvQ1FQlrxxPZ5G9Q3NhVKJdTPUGt2+e0iyaHGI1VoyMnRxH/NtNL+oamWkX5yGF0SLte4tJ0QfSrnom8X5KZfc1eoP+MckL8+2o6TfanwriYkpWC/syRUJlsdAC/p+rH1KO7DEmIu+9ilDOCqSbT0o5cHkxczZ8Gdtda/alLPayisQPR6nGBjCVspCd/djljRHYp78HyMox10CAO+Tevy3XMrHpIgD3eksMFuTAtMXmkAtXtO8gBDuZM9YSLeUNCtWJt7g+5M9IZa3nfdWdD0980wN83vT6xqjMtwVifu2IGYTP7dRZ0CLtEE60XYdr5/0za3m6KIThZlN4guYMf6jMZpLUL9x1XBkX/FYB3GNO9ISL52JaHOt0bx0lhM0gdCDYkc4SMDfRiZGAio/ORp1EqiNCiodp21gP7pxUL0p0SEcgyyTW5AdgkW7k2hO66QAXNMZtwY/F1mRXDT/E+T3PURYE5wb+AClN+X7IoFw+hsYd+tJ1uhpK4wMJCe7qq8v7zvfymq1f8vKPu7alr0tSKa0WC98X3UNd7d9rTTujROcLZD9wSla5mcYSBnQajZFBx6NB3aIvEkELg3cA+DR0KkVma5XWGM++F3A/b5SNZjZ5os5MXFw4WbXmISI6YfD17vMjo7EkpfYeCkSXGGvvy9QU+hlSl5iHFKWzbiQ7DNKO4tpoSqoB0+txxqfN/6wFn7boAIjRX0Lw6u/N0XbM+THXX4oaIxLybumhvLUVYVemfrLZ2Jvx4/RtxySSHw/4MRg2h4trdQyr9whqLIlwmF+fR1RPyzy4tw5ymP5KWJ+BsML6cD8Vk7/IHvAQ3voZtUV2F03w8koRQyuPKDaYYRpL33s7KFOn3YCdUjDQT84SyVm0fWKE4k+2nnAEs7Vl9N0a7UhK675fRUiF07e5XyDbK8Mpw3kP7fT92rHicpY9izlV5x2tw9+OtUzPrT5MAPE9j97GwPFQmZBkhZTkrAr019ZOE2dDLsAslRBgr5+L2OujaKqlAvv6MChMVi3z5BqT5v9Z2l5cCmzI+yas9SPasSIoxjFf0pCEb9gMOCM97kz+6jZ8T54KhVOfrj22aUgSUNpYcDXSmS7T77Pj4OTrQu1TUUWeUQ211G+zej9UJVErObOTFrDLzdVcYFGt2lB6latkOKCut9dry1+QQnxzUMUH72+FBhNgRwGy1oK7x76V1P4lopC92DKR0h8cQCx3kgfnfCk8HpOXk+/X1gyR1l55XK5L5MW4tjZyDkQ8FsLfV0uyHFW7fUeOCE2WpiqBNWPzfZCeNH25vtOYpkq4swK2b7kwkeyK+IwLIRIGHE7GyeiJTS75wVch2vZ69W8BFucCGhXay5EA7Jyf8BKXRYl3YZUeX7Puy+9wdWJ3DKsfxD/oN0C0oi5b32A89tM+SiG/t6Gh3k974WwWbA5MusRZJPYZ7eKWphhw43Z1//4M65QFJafbiuTuPNAGhq0EdMS9iGRc4xW29cJUJxeS7OvWQ3KeTTgc1mfT5PJXpR6FctfQcw/u0PlgblpDkTbYWfReaTbW7Hq5h1fwIRONO1kepdvQ6j9vG0lizOMjrvuh/M6kdUA53yxs4jzrnjWYBHENdnSvIhJwTYzeCbvplCkM+f6cco3XXPm6H7hiNkohlR+seYqX8l9JWIsaj2dGCwGov6na3wIbejHEZmrfiHyi0V9+u/6KzNRzbuiy/Th2QfSsxBqWryYkDm+kWn9DzSKtR5VoGGUEdbLruTPDbrbLA5YvAcCAzxbqXd6k5WUZPIOWp9s5YViw0YKENGTRvbtvQeusd14IPOAtD/g44ZA5rZukgVS1sKb+m1mM0Cy2xiow1Op/y9oECY9fYaQKw1T1nXocadvVtWKh3oFoCmq4GrV0SqkrijgejMDBcg1kiul9oH4H0ngkXDns/Eks9WucZqqTb5wy+ZJQm69BEtGf0foxkHjVhJCghs5s7xZ3jVZdANOnWEZtarYH3S0HKG+mma8XrwxCa6TdRe45GA5PHEoa3ASpA5I32L9bLjsJBOPeXp1IDC97T1Q14jiWCZvIVaVnOUMPbHjxySZATFwBNcz4pnhwFc15VloaEBfBej9B/CqWkmLIhk16qThxbPeF6tnzOndd6pB+1tMGcplTbx11QmyW4IITSw5GXQWaYC8Tvc5XlnSb+yiFqHwvZS/5yIBtQssWFVLEpUR5zP/etbM2dIB5OyUzg3f0BRmG2+zdyDtMYpX02G2td8EsEQQ6yC7j0EM/o8XXMBJWCH6WfuWtACz4co7Oh+dWDvjCiTg5zzZ0SNya2223L0tctL5rT+4O7m1FLKRKPJXuiFvnavZHaH99V1NatOqDn2ooMaTuoIjBVKjEU3TuE8RPQ7Q5+11r5PoJWfvmpATj6GJx1egFSKuMItJmNvZdyt3/BrT24EHUw5ZbdPjpwYQAmp1S89EqU0Q9UB7v1bf9ZcCvX/2Z9nlZph7zwbmO9clLyODRVi7JXi7/4kjL03WA47xjIzDJPXfqvKaUvamma4IpqLfman/BEk9zyBNgnP3qcHXLys655+W1UYFdr9Mv15G4YPAaqCxqsKBNwZUagoXitQqQUpzrg1Dh2mNaV2Gr9Atljjad/W8fArPNL8k96BekmNTRTorE1rQ9Yd2AXfiNLM9xU2qeKZHSPAYso9u6DHcsEF5sqOkuuxWCl3xb8/gD1vv0Lqnvo1mxidc5rVi6NomuwRfoTNhtHKsZdn+ZwbQ5PT5Nque2lkhFSBeYOzgr+hbH3rTGraOZstguhqwiG8AcRejYMwELnguG/BwyfBB7fy4UjiRZwXpH+bDcg/59ngmUVFBSEB/IRO/t81100vnlXCmalxiPn1DkyGQyTG08yQgP3EyUcHPZ4Qs8gcTZT9u7bTxDHR3Eecn00LdsO/C4Cs62THQ3xQzzK/OZaEkrUnZCiGv/vghMzGu4aLy8Lfx0jwUQDjJzCgMiw7z/i+TPhCTbYcq2AgrcMmsYDsZ/+b/AN9xQcpNsipOhA6fZtCnsk3Q98B2FYWgE6zqtSjltLFGqmhyzXsuOSlTjqHQMrQwW5rDkqrGRTINA5/w52O/ES+PsWWz14vaAXIYcAzrvEy9HdTjL/j5EDDcR5xN3Gj32CMW6dGi4ZvSi5cvZkt/83TLCxjao/KrsliDej/h6Bri62qk06oXh/AGlwnE5EIbvPpY1qKxnQH+sACpwFDE6g6FKXwPkJ0q5+Px/hjjvZplQ+MQuBKq04V9mPnArTY+jNPinnCWZzGrqVNINJclR/8Fy95pN8I9msk+Mhn+GHdUotwlaMSa0YIGID3ip0wk/WEWpO3BySGrsM208DOu4qZb21/7G+9XdXYgOP0JYfJYGRPriZx81+hy4PiKk1/c5EUjCGl5cfZAjNShAErcxiL48ew8Btaq+6+idwEUb9Rl5nnY2nIIaLfByMM5n/C+fTXf3b+fuL9sm8rQrfq8XpWJISt++ZYKYAFh+zlrhali2LJJkG0wyVbF8hP++08IQ+lqAySelYI3b2Bh5gJJxMjW0dmG2yjw7Iy/ymLCZ3uYknCw4USebAXw2Ozt01kEOF2RD1Mk26icINZQc2vSmd2Bb6R5ZukS+4CBG+PFbgUowZugXIOR8a5dwt42nkqCfDP4FLc8CRb3E/orvFi/A3JJOCwljr/B8pEu8pn1ZahzAKsfDHnYlLz6yDkDz3O2QTcgSOqppA6qJxDnexKcwDY3OHuDe5lhkqHhdd5KuO6hKlOsA1AArKwU+YEOkBKqN2IrQVG6ZVoXkRdR9HEOrgsqQx8g0u2rhnbA1QxlfHC98q36Ry3wV0SVllEywH6IyPxzVmDyeWXDcUF0ZKEWQX6urIlwOO4wOgBkjKSqvv7OcgOs4y9J4/FO7lR4IUiLiFF0OYZc1wxeR1R+UhFQdiOUfoRg173m/D/q2SjWUUzcHVfLHeHmBqp3YovYxwuPPxkuRgHlW5MdSBYaY0JhECewZX/wy6IFzE72HwLav32+8Lihlfj76UkISWH0/XA707lo5z6BgX/4UTdPu23JTrVenCFBoos1zQuXeqcKio36KXxXAab03d6liSxkFh8lqkGZ94XEhKezQU8nDV/0EnksqMlZ+BKABZtn0pkiIlp6nBTVuhGL0l22+Wp41PnvKqfCA1Q42GlnPIcmfAAYCGeUtLP4eWh2wXE7A+6qpIpnllzfTfp+TT2U1UwaKd5jB5/63BvvLTfu8XW9zpVkyXbj96n7A5OLh9oME9183ELAuVRJPzZHd9q/wWlz2MTijw/0N3/PLWKhuaS+Zq4Zj+bml8lDoe0B8ODY5rwL4srZtguMiR5byjc55vOfsUuSZXOHGbjGWB2+ptbJ3Vx4iTfGAW9+QK8pu9ebzGEIWIiNRhU4rHLCncxaSATm/64PHIDbXvmlsRXDlBfFUjhZ/M/vgPgZuyWh6HSCmxnUpnslr8K6mY+IHDOVl+uE4wxS2eEuT3ukQijk6T7VnQT/YzKm4UnXfdzeIKq4oQG0TE66m1apejDuIH4vpGssyHlpbut0ILuolbdPo/047aXPVb825yoyFBDQ4imighd+nPKrc6wPh+kSDTcaSa36TaBS7TrAy2Iu+2XreycIifHdPHBcPhdLfJHQnPnpFq9hdnL6QV/pYCnSCMEPRDdjL+Dj32QZLnOoA8SpgcU9m+35zz2Q1GQi7T1uOc/QcxH1CvpAiL56SP+N1C69Tm+I84EMFLwLjugUwYkK8BI8pJdgtMh3GPF9EVBMYOxIwZcv/dKWHbg8KzDd+T3TNlKeG5d4PiebRJwHclS8Ru5pe8q+FB7h6FqdYgthjWxDAbkS9QgzeaKnUlPTXMemfpx8NOTLVUQJ3naJCKyVH475FXV8bPneU5WKo3Yb8u1ofW1WyWJN6jSmQhuAklJfrzC/qEWpY045Aop+Mg+HCu5YowN0reJ2r1/2fDmCi6ntn1uJNhd3NmVFm8uA3nXqG78UX739ChG9vqrfT//08AveXHTTgXFJ0jexFxY8OPAI0gsVVQc5pMMPptb3KXrdqiya5QBiVPGyrEEVB/ouTXc2X+OWJZkSWQTB7CtdnKN8AAJHnSIdDvDtw2h79+w0DDlrhmQeowJLqN/c5Ai76PNbHbfJVLuipcvLfolK2lqePwyM7PndmaY1c1te7nSU8SNJm0f6L/3++h12vc6+7W1qjjb63SpLtAXx2IK491BwikKn8OU8yro/1tbbhVN8RWmrdE7T51+xnrmt/iHkuxU8EA1/ClK727gLnla5xZ6S1vCK8doe5gRvhu7pDeeIlMLHZw7YhrBnIsIPSzcbry+8IvU1vwwzaSXRMvnWkv7I2hfKt3JGlJ+ntEUEHMY0LoeeHOi9SXYyTRM21KPE0mcr/3GDOesxfaPQhm3aKavCuG2Q4TcIE/nuT6FPdTNmnVfQvMIDr7ecevwTtKMgL+Xtei68Rx/h12BvPS2sL0VxEOYuo6h4Ssi3dbPJfTc+261eQeTPuSlngh7gYu4EIAqsrEdNNThhkQzPCJbt4zp6brD0jWYf8H3H0+f/2lMqBCGFjJBpTDG9qiN19oFDkmslJvKlFhg562goWc6ZPnek5AmglLys3K0gLOyJ/IYCHiTc0PhHHELZ95wFCbBWLR6C6OcKZSdgIzsmIV2bYcYTwsUEbkkCOZ5e2GSJhnNcLHAzzymWaHEgn/0YDfMIidE7p4fUltddIbsexhUOATpT5CG7AyKT3uu4qjZzgdnKqzoOeogAf8NwTaa7CjS6tRExq8SR85ww5h4PqfwfrrmxVIsd9v+kRD9tnEFnxFPzEKoye1hQgBJj13n8kYD92cAJaBlz0eP0LaZHdWPPY9cWq1DWNYrBivTLwPgtlVzWTS9MoiSvINw63qVx5kPc9Elrnp3JivdVT73ZeNdoyzhsspBDI2sWD7NJe2n7dN5EQFNT4blHF6cn09ZPX0cr8gqJRYYPDGTJMLpEyDwLZwAt77q1DhzgzzA92Y19c5tDRPG0eljiuNmj7TtD6vYZMBa+zeubbbdzjMI2gIcrXMO+PIkIObMKeBlUsjXO0/BW7v4ud1j9zsW2oHKo58+joW9AwMtELV0lQClJfFpKeRrNzySKjpUjuwayC33+yk3s777fidhcymRgoIO70kdNtry+F3P+BkrcN0CJQyNG7pNzHpKxbkbhvTbQ8uCCYE62ZkHRwDL+0N+d3ucYvpy51wMN15tNyKUISJ2at9nbxqFVfbKXAVVmRReB1tJBAo7IwPh1wbd8nGoOPFkdYAy09CDGCAdn9zY6RcaoYZv/wpAXHpfnFJ+YzqQ+JXR/RcJ6OvZ5chGJlZysH7xftLRq6DntIK4xfwjwjo4iXrFSEhbNHTkwcp30nycbgtMmTuT8zdTrZ05MR+Gc3kmTlg2msX9Tqi5JRXknJfL3bv+8PzorStjmG2w3o5CDgwNjyE+KQGH+CmCSPc66SVET2H0Nr4fpqSpcLJ55SgaUuLDwxQWQ5dBFP6rJsGE3I1a/QOy5f04egCyyFE8NvJ3e/s0eMLrF2HxhBLFUUWtpz7hnUqPUzc4AqsMZoTOeAEO+PYdZbwi1GeFgFtQjKXAjISUO00ZkUv2qqIv9n/AIRa1AEyCX3y/iVpiUkhW5Fx21hOhOYLR8yhUsGbC2uoYqyDQjIcLo0KSigd+GUbtHJdpfV2BfKDPJISXfp+NqMium+ZkyJL0RgmimOZBTD8F+7sKGKseVKtp/IXJAX5ahrFczZ/AafBwWkZGH55OCCZIgEbnxHKADubYkNgstRdM8ijx6cbRDckn8XPcsKNFy14Coj4WMiNChH+dMqxNAjh/5DZcWRTnLfLKVANS9s0CjhPTtYhdXxlhmyjWTvAwleLM/qX8AZ/jCSxoZV4B92vOVd//ms/JMOX/O+5J7MurhSGrMF/3+3m38E3MeODt6+cKvAX9vRZul491aWWm+78jEWQFHqP9FbdwYTyQzKQSql36yltUvqJrBMTac6iDqjM8XamFBiZGYE48Nfj/fLsBPIyMvud5KogsBX2U1xtVs3xcrqtqTKxfkxHgaf0fFx0UVYhzhrqBg4N+ZWKMC9HVLTdR71WXeJIPzDnl0TlaHLM6wNIJAMRrOv1tyQmlqZKNIZEYXx6M81HHdgYllOQH3+6G9D4TvNXwx/nSUQaicY+E5M7cnJS5kuoVw2LmKSCqv1+xMqlf0CDBLXI/kj0hgFmFTp2qmD/x5el6ZEhcKxjIyo3ZfPgID5DP4dNw4eTQA5e6tZWXgqdqq90HyZXOOx4IkMMiA48TNWh/ANeAChxWpyKwHLwLZ6FJr5O02zE1hwoXQ8R6g4P15t4vS39LmnqBxHu/Rni4t/sCTTWSRaH5Lr4D5pk9dm0Zn8YgE+flMtEsMTe80FGNdobxqtE7FYaUmZ0Fwm9WrcT5SCCNTgxQ/QYfU4CUOSmlmEhhKvdNdNCRLEt9kpXq0rb5jNcdU3LmqkIKVhcMSDI74jIE8TfbD9+YQsa76rFTv+fEZ9PO1Wh1quePYlWjHxh5cCSqD0ZQnlgW2f2I3IejwBYBtkm0elSY79XKvmFzJznDRHFs94KqjHZuO18T4NdiM0jVlHYwjXplhAG2AVv8QIRedzYysioppu1Xd9G0aEeRHNO4DfCL1fG4vV7drUiwOuEoqFF8wPpk8qHkuipftGO6aJ8rdwwDuAGLipZKxyv10dMDA3Z6g6aeB0V2A8CoP5YCBDeu2MAHWIra9k28CPjjBq0JjRjYopc00Za9Svmw2JZ2/i4GRBoqrRgVdTQ6AikowkSHYlGQPDHsCOthEXHkx+9XK45livLRuk0KjXGaZKP/2sA/PcxzhThiHUgjipMHEjiCyjLDJ4ToDMd5KxHwqvLC4EVRK+lzwEqYe1ryN9ax4BoNMrikAxR2KN42sCu0PhX7+75rT7UCbciGFjk7MhL8VeATrtkhdtcWqq2YElIBL24NFp9ElPkhOlvMVXu9hU+rL0qsyd+Qf0vZ50xa9TwL0lhzgfPbsBdgdyMKhdyYremYIDxmYk7s26OnQe4Dd6z8mXLwJJSIUiTDdIuXxwdoagxkXi8ibj9VT0quW9bcTeLmu7Aunh3Du9JQ/IDR1lh8cp0ReOrQ+IwJdpNDuyTiHUEGOXYipbZj3zibLhX4YV/Ew5yEaypVCMpFEo2ZbutxezXoYhSUh873s8IFXAsf5Bj9QTFjhwajjGL3CjEJbatteOA2FVji6Te8dytD84uENqJkSJQVmPOVbCmQ6b7sfKuyAelAYF2562/pSvFPagD7NbuWwe1SXkCYWf7p+fy+cH8aYVvnAQoVJYFYdbCg2KfsHwL/5omgg1b/XUg3Awxo7ryThGnOa0yjFbNbCppYVMnfac2199NOmmO6EQ1TpWl3MnoFShpMgHcZa9JpdnXuhWLWSlBdhZza0T+2MAXGQo3WTbQWLgPtfizyg4V6cngzTyBb7Zfr0RCM2foODRMSM1gEk/MPpaneMs19aR+WDs/jezlTiUSFrib7D05++kD+tH+1C+dnuplbhVjbOpabObAhjGk+zWGOWODCBj2gtWw6p0AE5KpfTgJk/Q0imKQDlWknYqsV9/eBUBNi5FettSpEt/s/KxAojge9gqWLF1Z+wCsf3tuF3z3lffIRK5g06Aez2uF4l8/hx1gC9SEWitXMOqhdG70OW9G8fip0PNW7pnlexXxjErE/ftVl8oTyRKFl20rVclqYAllWRf5sUR0SKo8AqQ6hC5ypr3+TgnkmqHXYg8I1HVIoyBS0XQKdk4O9sO+Au4CTWYKEe2L1MeQxQLWxTah5SU14FhnhxGZe/qLeLIbEem6NNCpGN6OkwGVDGBewm8bQBqWBh/wernCoWbJBkZ0TRke2vvLBsscMUaKId5OqfR//Au6kO7HqSwu8UaSMZLSlXZR/sok72EmgvbpftOxI/RoLl7h6+bLChaJ6OYfTPxE1iuUwAsEkMAdhWDC8N4CRDKLg85FyBRUn/sGgPhStL5zXHL5yp9CVMrhuMCCdFol/6bNUq4t2FC12EAHSO3JZ2OK4V8DjkOMO1g4EtwMXVvPVp5aHd00hDjmRWfcOyVi3N8mEvg2c4CU8iv3xoGr9upKFXGkGZ/ZqqQZbChJj4JeAIfoUJ3yblQYZo2veh8753cVrciuV+deopM3NQgLC/CCtLlPdvyE64ID8Nll+5wQSknUTmBPd9Hkmru08LqoBmrsSXt1TItpf3qvJCQkHLSTziIc+64GDRt24Wtetq4PZBUTaX0Ad7WI578yGmdt+VDXNuQ7PJSuCwW0ppqGL74GrcKejsqq9KhVeLu2AyOn2X3pZsxf8sYKKKrTdLWfuoCWhFf227Ne4PBTkBms/gAWnA525oKKHWY2XeQTjMw6Zpr2CMBTwUYccy6zC8+0UACLaFA4r0p/YfcW4BH0CNZrJeuZRFQtX7XoQDvn4ZJdeeKhrW0U3FLSjcemsTSyEB7xz1vwQoe7dsvLANsmAn1+4WmvvefTYI+MWZx4wd/y2MLoAqx1qwIATN53jYxk6EzSBQl7+tIaJnV9SaVvNSpuBZJYVz6eTMZ4S+MP89NOohmLFee6eJknPpoFS632ijKvugZW/rSI2DlScqIT5S5WxQTxcggaXKeYPd5GlAL7OVtN/I0erofyncLhUJOIYDUmshh33Ae10kTFyjTaW+xn7MScGAj60aE5dcCga+uBA57ASyhP792nbaUI+E3Iv2ncLVMvA+tUB/lzSSjcKjd/08NczI8ocLoZ8MVTEeVQ/dnc7T6W/hGPQ8+Ue0Fp9Gx2R+CD8zDrMHZGASUpQ=="
  }
 }
