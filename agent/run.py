@@ -59,9 +59,13 @@ def build_card(ad, today):
     crops = R.detect_crops(" ".join(x for x in (ad.get("rubric"), ad.get("title"), ad.get("text")) if x))
     if not crops:
         return None, "not_crop"
+    selling = ad["source"] in S.SELL_SOURCES
+    verb = "Продам " if selling else "Куплю "
     terms, farm_hits, deliv_hits = R.classify(" ".join(x for x in (ad.get("title"), ad.get("text")) if x))
+    if selling:  # продавець: умови «з місця / CPT» — це правило для покупців, тут не відсіюємо
+        terms, farm_hits, deliv_hits = "seller", [], []
     if terms == "delivery":
-        title = R.strip_contacts(ad.get("title") or "") or "Куплю " + ", ".join(c.lower() for c in crops[:3])
+        title = R.strip_contacts(ad.get("title") or "") or verb + ", ".join(c.lower() for c in crops[:3])
         return {"id": ad["id"], "source": ad["source"], "url": ad["url"], "title": title[:110],
                 "signs": deliv_hits[:3]}, "delivery"
 
@@ -74,7 +78,7 @@ def build_card(ad, today):
     company = R.company_or_none(ad.get("company_hint")) or R.company_or_none(ad.get("author"))
     title = R.strip_contacts(ad.get("title") or "")
     if not title:
-        title = "Куплю " + ", ".join(c.lower() for c in crops[:3])
+        title = verb + ", ".join(c.lower() for c in crops[:3])
     if len(title) > 110:
         title = title[:107].rsplit(" ", 1)[0] + "…"
 
@@ -141,12 +145,17 @@ def main():
                 if k not in seen["phones"] or d < seen["phones"][k]:
                     seen["phones"][k] = d
 
+    if PHONES_PASSWORD:
+        seen.setdefault("phones_sell", {})  # номери продавців — окремо від номерів трейдерів
+
     statuses, new_cards, rejected = [], [], []
-    counts = {"farm": 0, "unclear": 0, "delivery": 0, "duplicate": 0, "dup_phone": 0}
+    counts = {"farm": 0, "unclear": 0, "delivery": 0, "duplicate": 0, "dup_phone": 0,
+              "seller": 0, "dup_seller": 0}
 
     for key, name, home, fn in SOURCES:
         st = {"key": key, "name": name, "url": home, "ok": True, "error": "", "found": 0, "new": 0}
         print(f"→ {name}: починаю", flush=True)
+        selling = key in S.SELL_SOURCES
         S.PARTIAL.clear()
         S.set_deadline(R.RULES.get("seconds_per_site", 480))
         try:
@@ -179,17 +188,21 @@ def main():
                     continue
                 fp = fingerprint(ad, card["crops"])
                 if fp and fp in seen["fps"]:
-                    counts["duplicate"] += 1
+                    counts["dup_seller" if selling else "duplicate"] += 1
                     continue
                 if fp:
                     seen["fps"][fp] = today.isoformat()
                 if PHONES_PASSWORD and ad.get("phones"):
                     keys = [phone_key(p) for p in ad["phones"]]
-                    if any(k in seen["phones"] for k in keys):
-                        counts["dup_phone"] += 1  # цей номер уже був — трейдер відомий, не показуємо вдруге
+                    known = seen["phones_sell" if selling else "phones"]
+                    if any(k in known for k in keys):
+                        # цей номер уже був — людина відома, не показуємо вдруге
+                        counts["dup_seller" if selling else "dup_phone"] += 1
                         continue
+                    if selling and any(k in seen["phones"] for k in keys):
+                        card["also_buys"] = True  # цей номер є і в оголошеннях «Куплю» — схоже на трейдера
                     for k in keys:
-                        seen["phones"][k] = today.isoformat()
+                        known[k] = today.isoformat()
                 counts[verdict] += 1
                 st["new"] += 1
                 new_cards.append(card)
@@ -211,15 +224,17 @@ def main():
     old = (today - timedelta(days=180)).isoformat()
     seen["ids"] = {k: v for k, v in seen["ids"].items() if v >= old}
     seen["fps"] = {k: v for k, v in seen["fps"].items() if v >= old}
-    if "phones" in seen:
-        seen["phones"] = {k: v for k, v in seen["phones"].items() if v >= old}
+    for book in ("phones", "phones_sell"):
+        if book in seen:
+            seen[book] = {k: v for k, v in seen[book].items() if v >= old}
 
+    new_traders = len(new_cards) - counts["seller"]
     failed = [s["name"] for s in statuses if not s["ok"]]
     run = {
         "generated_at": now.isoformat(timespec="minutes"), "run_date": today.isoformat(),
-        "new_total": len(new_cards), "new_farm": counts["farm"], "new_unclear": counts["unclear"],
+        "new_total": new_traders, "new_farm": counts["farm"], "new_unclear": counts["unclear"],
         "rejected_delivery": counts["delivery"], "duplicates": counts["duplicate"], "failed": failed,
-        "dup_phones": counts["dup_phone"],
+        "dup_phones": counts["dup_phone"], "new_sellers": counts["seller"], "dup_sellers": counts["dup_seller"],
     }
     out = {"run": run, "sources": statuses, "ads": ads, "rejected_today": rejected}
     if PHONES_PASSWORD:
@@ -233,9 +248,10 @@ def main():
     save(SEEN, seen)
 
     msg = (f"🌾 Зернотрейдери «з місця» — {today.strftime('%d.%m.%Y')}\n"
-           f"Нових: {len(new_cards)} (з місця: {counts['farm']}, неясні: {counts['unclear']})\n"
+           f"Нових: {new_traders} (з місця: {counts['farm']}, неясні: {counts['unclear']})\n"
            f"Відсіяно CPT/доставка: {counts['delivery']}, дублів: {counts['duplicate']}, "
-           f"номерів, що вже були: {counts['dup_phone']}")
+           f"номерів, що вже були: {counts['dup_phone']}\n"
+           f"🚜 Нових продавців зерна: {counts['seller']}")
     if failed:
         msg += "\n⚠️ Не відкрився: " + ", ".join(failed)
     partial = [s["name"] for s in statuses if s["ok"] and s.get("partial")]

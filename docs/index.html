@@ -72,7 +72,7 @@ input[type=number]{padding:8px;border:1px solid var(--line);border-radius:8px;ba
 .mbtn{display:block;text-align:center;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:9px;padding:9px 4px;font-size:13px;font-weight:600;text-decoration:none;cursor:pointer;font-family:inherit}
 .mbtn.tg{border-color:#2a9fd8}.mbtn.wa{border-color:#25a95a}.mbtn.vb{border-color:#7b519d}
 .mbtn.ln{grid-column:1/-1;border-color:var(--accent);color:var(--accent)}
-#tpl,#tpl2{width:100%;margin-top:6px;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:14px/1.4 inherit;resize:vertical}
+#tpl,#tpl2,#tpl3,#tpl4{width:100%;margin-top:6px;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:14px/1.4 inherit;resize:vertical}
 .hint{font-size:12px;color:var(--muted);margin-top:6px}
 .toast{position:fixed;left:16px;right:16px;bottom:16px;max-width:520px;margin:0 auto;background:var(--ink);color:var(--bg);padding:12px 14px;border-radius:10px;font-size:14px;z-index:5;box-shadow:0 4px 18px rgba(0,0,0,.25)}
 .rej p{margin:8px 0;font-size:14px}
@@ -92,6 +92,7 @@ input[type=number]{padding:8px;border:1px solid var(--line);border-radius:8px;ba
   <div class="tabs" role="tablist">
     <button class="tab" role="tab" data-tab="farm" aria-selected="true">З місця <span id="c-farm"></span></button>
     <button class="tab" role="tab" data-tab="unclear" aria-selected="false">Неясно — перевірити <span id="c-unclear"></span></button>
+    <button class="tab" role="tab" data-tab="seller" aria-selected="false">Продавці <span id="c-seller"></span></button>
   </div>
 
   <details class="filters">
@@ -111,12 +112,16 @@ input[type=number]{padding:8px;border:1px solid var(--line);border-radius:8px;ba
   </details>
 
   <details class="filters" id="tpl-box">
-    <summary>✉️ Текст повідомлення трейдерам</summary>
-    <div class="hint">Перше повідомлення (кнопки Telegram / WhatsApp / Viber / Текст):</div>
+    <summary>✉️ Тексти повідомлень</summary>
+    <div class="hint"><b>Трейдерам.</b> Перше повідомлення (кнопки Telegram / WhatsApp / Viber / Текст):</div>
     <textarea id="tpl" rows="3"></textarea>
     <div class="hint">Друге повідомлення — з посиланням, коли трейдер відповів (кнопка «🔗 Посилання»):</div>
     <textarea id="tpl2" rows="4"></textarea>
-    <div class="hint">Підставляється автоматично: {оголошення} — заголовок оголошення, {сайт} — де знайшли, {культура} — що купує (наприклад «кукурудзу»), {область}. Текст зберігається на цьому пристрої.</div>
+    <div class="hint"><b>Продавцям.</b> Перше повідомлення:</div>
+    <textarea id="tpl3" rows="3"></textarea>
+    <div class="hint">Друге повідомлення — з посиланням:</div>
+    <textarea id="tpl4" rows="4"></textarea>
+    <div class="hint">Підставляється автоматично: {оголошення} — заголовок оголошення, {сайт} — де знайшли, {культура} — що купує або продає (наприклад «кукурудзу»), {область}. Текст зберігається на цьому пристрої.</div>
     <div class="row"><button class="sbtn" id="tpl-reset">Повернути стандартний текст</button></div>
   </details>
 
@@ -150,9 +155,9 @@ let DUP_HIDDEN = new Set(), DUP_COUNT = {};
 function computeDups(){
   DUP_HIDDEN = new Set(); DUP_COUNT = {};
   if (!PHONES) return;
-  const owner = {};
+  const owner = {};  // трейдери й продавці рахуються окремо
   for (const a of DATA.ads){
-    const ps = PHONES[a.id] || [];
+    const ps = (PHONES[a.id] || []).map(p => (a.terms === "seller" ? "s" : "b") + p);
     const o = ps.map(p => owner[p]).find(Boolean);
     if (o){ DUP_HIDDEN.add(a.id); DUP_COUNT[o] = (DUP_COUNT[o]||0) + 1; }
     else ps.forEach(p => { owner[p] = a.id });
@@ -166,11 +171,18 @@ const OLD_TPL_2 = `Добрий день. Бачив вашу об'яву в і�
 const TKEY2 = "uagro-template2-v1";
 const DEFAULT_TPL2 = `Подивіться платформу UAGRO — там фермери щодня викладають заявки на продаж урожаю з господарства по всій Україні: https://uagro.trade/
 Реєстрація і користування зараз безкоштовні.`;
-let STD = {}, TPL = DEFAULT_TPL, TPL2 = DEFAULT_TPL2;
+const TKEY3 = "uagro-template-sell-v1", TKEY4 = "uagro-template2-sell-v1";
+const DEFAULT_TPL3 = `Добрий день. Бачив ваше оголошення в інтернеті. Ви ще продаєте {культура}?`;
+const DEFAULT_TPL4 = `Подивіться платформу UAGRO — там можна викласти заявку на продаж урожаю з господарства: https://uagro.trade/
+Реєстрація і користування зараз безкоштовні.`;
+let STD = {}, TPL = DEFAULT_TPL, TPL2 = DEFAULT_TPL2, TPL3 = DEFAULT_TPL3, TPL4 = DEFAULT_TPL4;
+const firstTpl = a => a.terms === "seller" ? TPL3 : TPL;
+const secondTpl = a => a.terms === "seller" ? TPL4 : TPL2;
 function loadExtra(){
   try{ STD = JSON.parse(localStorage.getItem(DKEY)||"{}") }catch(e){ STD = {} }
   try{ TPL = localStorage.getItem(TKEY) || DEFAULT_TPL }catch(e){ TPL = DEFAULT_TPL }
   try{ TPL2 = localStorage.getItem(TKEY2) || DEFAULT_TPL2 }catch(e){ TPL2 = DEFAULT_TPL2 }
+  try{ TPL3 = localStorage.getItem(TKEY3) || DEFAULT_TPL3; TPL4 = localStorage.getItem(TKEY4) || DEFAULT_TPL4 }catch(e){}
   if (TPL.startsWith(OLD_TPL_START) || TPL === OLD_TPL_2) TPL = DEFAULT_TPL;
 }
 // культура у формі «що купуєте?»: кукурудза → кукурудзу, соя → сою
@@ -181,9 +193,9 @@ function cropText(a){
   if (!list.length || list.length > 3) return "зерно";
   return list.length === 1 ? list[0] : list.slice(0, -1).join(", ") + " і " + list[list.length - 1];
 }
-function saveExtra(){ try{ localStorage.setItem(DKEY, JSON.stringify(STD)); localStorage.setItem(TKEY, TPL); localStorage.setItem(TKEY2, TPL2) }catch(e){} }
+function saveExtra(){ try{ localStorage.setItem(DKEY, JSON.stringify(STD)); localStorage.setItem(TKEY, TPL); localStorage.setItem(TKEY2, TPL2); localStorage.setItem(TKEY3, TPL3); localStorage.setItem(TKEY4, TPL4) }catch(e){} }
 const daysSince = iso => iso ? Math.floor((Date.now() - new Date(iso).getTime()) / 86400000) : 0;
-function messageFor(a, tpl = TPL){
+function messageFor(a, tpl = firstTpl(a)){
   return tpl.replaceAll("{оголошення}", a.title || "")
             .replaceAll("{сайт}", SRC[a.source] || a.source || "")
             .replaceAll("{культура}", cropText(a))
@@ -212,7 +224,7 @@ function msgButtons(a, phone){
       <button class="mbtn ln" data-id="${esc(a.id)}" data-app="link">🔗 Посилання — друге повідомлення</button>
     </div>`;
 }
-const SRC = {"agrotender":"Agrotender","agro-ukraine":"Agro-Ukraine","clunya":"Clunya","agrorynok":"Агроринок","agrorynok-bid":"Агроринок — майданчик","graintrade":"GrainTrade","agro-exchange":"life AGROS","zernoua":"ZernoUA","zerno-agrotender":"Agrotender Закупівля"};
+const SRC = {"agrotender":"Agrotender","agro-ukraine":"Agro-Ukraine","clunya":"Clunya","agrorynok":"Агроринок","agrorynok-bid":"Агроринок — майданчик","graintrade":"GrainTrade","agro-exchange":"life AGROS","zernoua":"ZernoUA","zerno-agrotender":"Agrotender Закупівля","agrotender-sell":"Agrotender Продам"};
 const KEY = "uagro-statuses-v1";
 let DATA = {ads:[],sources:[],run:{}}, TAB = "farm", ST = {}, LIMIT = 50, PHONES = null;
 const PKEY = "uagro-phones-pass";
@@ -250,7 +262,7 @@ function render(){
   const today = run.run_date;
   const pmin=num("pmin"), pmax=num("pmax"), vmin=num("vmin"), vmax=num("vmax");
   const onlyNew=document.getElementById("onlynew").checked, hideBad=document.getElementById("hidebad").checked, keepUnknown=document.getElementById("nodeal").checked;
-  const counts = {farm:0, unclear:0};
+  const counts = {farm:0, unclear:0, seller:0};
   const hideDup = document.getElementById("hidedup").checked;
   computeDups();
   const shown = DATA.ads.filter(a => {
@@ -266,6 +278,7 @@ function render(){
   });
   document.getElementById("c-farm").textContent = `(${counts.farm||0})`;
   document.getElementById("c-unclear").textContent = `(${counts.unclear||0})`;
+  document.getElementById("c-seller").textContent = `(${counts.seller||0})`;
   const list = document.getElementById("list");
   if (!shown.length){ list.innerHTML = `<div class="empty">Тут поки порожньо.</div>`; return; }
   const rest = shown.length - LIMIT;
@@ -276,6 +289,7 @@ function render(){
     const badges = [
       a.first_seen === today ? `<span class="b new">Нове сьогодні</span>` : "",
       a.dnd ? `<span class="b dnd">Не турбувати</span>` : "",
+      a.also_buys ? `<span class="b cpt">Також купує — схоже на трейдера</span>` : "",
       a.also_delivery ? `<span class="b cpt">Також CPT</span>` : "",
       st ? `<span class="b st">${esc(STATUSES.find(s=>s[0]===st)?.[1]||"")}${STD[a.id] ? " " + fmtDate(STD[a.id]) : ""}</span>` : "",
       st === "sent" && daysSince(STD[a.id]) >= 3 ? `<span class="b new">Нагадати — ${daysSince(STD[a.id])} дн. без відповіді</span>` : "",
@@ -294,7 +308,7 @@ function render(){
         ${a.company ? `<dt>Компанія</dt><dd>${esc(a.company)}</dd>` : ""}
         <dt>Дата</dt><dd>${fmtDate(a.posted)} · ${esc(SRC[a.source]||a.source)}</dd>
       </dl>
-      ${a.signs && a.signs.length ? `<div class="sign">Ознака «з місця»: ${esc(a.signs.join(", "))}</div>` : `<div class="sign">Умови в оголошенні не вказані</div>`}
+      ${a.terms === "seller" ? "" : a.signs && a.signs.length ? `<div class="sign">Ознака «з місця»: ${esc(a.signs.join(", "))}</div>` : `<div class="sign">Умови в оголошенні не вказані</div>`}
       <div class="row">
         <a class="orig" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">Відкрити оригінал →</a>
         ${STATUSES.map(([k,l]) => `<button class="sbtn${st===k?" on":""}" data-id="${esc(a.id)}" data-st="${k}">${l}</button>`).join("")}
@@ -320,7 +334,7 @@ function renderHead(){
     : `<span class="fail" title="${esc(s.error)}">✗ ${esc(s.name)}: не відкрився</span>`).join("");
   document.getElementById("summary").innerHTML =
     `<b>Сьогодні нових: ${r.new_total ?? 0}</b> — з місця ${r.new_farm ?? 0}, неясних ${r.new_unclear ?? 0}<br>
-     <span class="sub">Відсіяно CPT/доставка: ${r.rejected_delivery ?? 0} · дублів: ${r.duplicates ?? 0}${r.dup_phones != null ? ` · номерів, що вже були: ${r.dup_phones}` : ""}</span>
+     <span class="sub">Відсіяно CPT/доставка: ${r.rejected_delivery ?? 0} · дублів: ${r.duplicates ?? 0}${r.dup_phones != null ? ` · номерів, що вже були: ${r.dup_phones}` : ""}</span>${r.new_sellers != null ? `<br>Нових продавців зерна: ${r.new_sellers}` : ""}
      <div class="src">${src}</div>`;
   const rej = DATA.rejected_today || [];
   if (rej.length){
@@ -345,7 +359,7 @@ document.getElementById("list").addEventListener("click", e => {
     const a = DATA.ads.find(x => x.id === m.dataset.id); if (!a) return;
     const app = m.dataset.app;
     if (app === "link"){
-      copyText(messageFor(a, TPL2)).then(ok => toast(ok ? "Повідомлення з посиланням скопійовано — вставте в чат" : "Не вдалося скопіювати"));
+      copyText(messageFor(a, secondTpl(a))).then(ok => toast(ok ? "Повідомлення з посиланням скопійовано — вставте в чат" : "Не вдалося скопіювати"));
       return;
     }
     if (app === "copy-nophone"){
@@ -367,8 +381,11 @@ document.getElementById("list").addEventListener("click", e => {
 });
 document.getElementById("tpl").addEventListener("input", e => { TPL = e.target.value; saveExtra(); });
 document.getElementById("tpl2").addEventListener("input", e => { TPL2 = e.target.value; saveExtra(); });
+document.getElementById("tpl3").addEventListener("input", e => { TPL3 = e.target.value; saveExtra(); });
+document.getElementById("tpl4").addEventListener("input", e => { TPL4 = e.target.value; saveExtra(); });
 document.getElementById("tpl-reset").addEventListener("click", () => {
-  TPL = DEFAULT_TPL; TPL2 = DEFAULT_TPL2;
+  TPL = DEFAULT_TPL; TPL2 = DEFAULT_TPL2; TPL3 = DEFAULT_TPL3; TPL4 = DEFAULT_TPL4;
+  document.getElementById("tpl3").value = TPL3; document.getElementById("tpl4").value = TPL4;
   document.getElementById("tpl").value = TPL; document.getElementById("tpl2").value = TPL2; saveExtra(); toast("Стандартні тексти повернено");
 });
 document.getElementById("export").addEventListener("click", () => {
@@ -384,6 +401,8 @@ document.getElementById("import").addEventListener("change", async e => {
 loadSt(); loadExtra(); loadCT();
 document.getElementById("tpl").value = TPL;
 document.getElementById("tpl2").value = TPL2;
+document.getElementById("tpl3").value = TPL3;
+document.getElementById("tpl4").value = TPL4;
 document.getElementById("forget").addEventListener("click", () => {
   try{ localStorage.removeItem(PKEY) }catch(e){} PHONES = null; render(); alert("Пароль забуто на цьому пристрої");
 });

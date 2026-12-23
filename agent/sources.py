@@ -106,10 +106,19 @@ AT_GROUPS = {"150": "Зернові", "16": "Олійні", "2": "Бобові"}
 
 
 def agrotender(cutoff, today, is_seen):
+    return _agrotender("agrotender", "buy", cutoff, today, is_seen)
+
+
+def agrotender_sell(cutoff, today, is_seen):
+    """Продавці зерна: та сама дошка, розділ «Продам»."""
+    return _agrotender("agrotender-sell", "sell", cutoff, today, is_seen)
+
+
+def _agrotender(source, board, cutoff, today, is_seen):
     ads, seen_ids = [], set()
     for gid in AT_GROUPS:
         for p in range(1, MAX_PAGES + 1):
-            url = f"{AT}/board/buy_t{gid}" + (f"_p{p}" if p > 1 else "")
+            url = f"{AT}/board/{board}_t{gid}" + (f"_p{p}" if p > 1 else "")
             html = list_page(url, ads)
             if html is None:
                 break
@@ -135,8 +144,10 @@ def agrotender(cutoff, today, is_seen):
                     fresh_on_page += 1
                 if not d or d < cutoff:
                     continue
+                if board == "sell" and any(w in _txt(a).lower() for w in _ZA_NOT_GRAIN):
+                    continue  # олія, шрот, макуха — це переробка, а не зерно
                 ads.append({
-                    "source": "agrotender", "id": f"agrotender:{pid}", "url": f"{AT}/board/post-{pid}",
+                    "source": source, "id": f"{source}:{pid}", "url": f"{AT}/board/post-{pid}",
                     "title": _txt(a), "rubric": _txt(it.select_one("span.rubric")),
                     "price_text": _txt(it.select_one("span.price")), "volume_text": _txt(it.select_one("span.unit")),
                     "author": _txt(it.select_one("span.author")), "region_text": _txt(it.select_one("span.region")),
@@ -147,7 +158,7 @@ def agrotender(cutoff, today, is_seen):
     # спочатку нові оголошення, потім — уже бачені без телефону
     order = [a for a in ads if not is_seen(a["id"])] + [a for a in ads if is_seen(a["id"])]
     for ad in order:
-        if is_seen(ad["id"]) and (not WANT_PHONES[0] or ad["id"] in HAS_PHONE):
+        if is_seen(ad["id"]) and (board == "sell" or not WANT_PHONES[0] or ad["id"] in HAS_PHONE):
             continue
         try:
             soup = BeautifulSoup(fetch(ad["url"]), "html.parser")
@@ -621,4 +632,8 @@ SOURCES = [
     ("agro-exchange", "life AGROS", "https://agro-exchange.com.ua/?board=buy", agro_exchange),
     ("zernoua", "ZernoUA", "https://zernoua.com/ua/board/", zernoua),
     ("zerno-agrotender", "Agrotender Закупівля", "https://zerno.agrotender.com.ua/purchases", zerno_agrotender),
+    ("agrotender-sell", "Agrotender Продавці", "https://agrotender.com.ua/board/sell", agrotender_sell),
 ]
+
+# Джерела, де шукаємо не трейдерів, а продавців зерна (окрема вкладка на сторінці)
+SELL_SOURCES = {"agrotender-sell"}
